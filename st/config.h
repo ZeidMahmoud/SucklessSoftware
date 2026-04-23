@@ -19,7 +19,7 @@ static int borderpx = 5;
 static char *shell = "/bin/sh";
 char *utmp = NULL;
 /* scroll program: to enable use a string like "scroll" */
-char *scroll = NULL;
+char *scroll = "scroll";
 char *stty_args = "stty raw pass8 nl -echo -iexten -cstopb 38400";
 
 /* identification sequence returned in DA and DECID */
@@ -96,7 +96,7 @@ unsigned int tabspaces = 8;
 /* Terminal colors (16 first used in escape sequence) */
 static const char *colorname[] = {
 	/* 8 normal colors */
-	"#232626",
+	"#1d2021",
 	"red3",
 	"green3",
 	"yellow3",
@@ -106,7 +106,7 @@ static const char *colorname[] = {
 	"gray90",
 
 	/* 8 bright colors */
-	"#232626",
+	"#1d2021",
 	"red",
 	"green",
 	"yellow",
@@ -120,8 +120,8 @@ static const char *colorname[] = {
 	/* more colors can be added after 255 to use with DefaultXX */
 	"#cccccc",
 	"#555555",
-	"gray90", /* default foreground colour */
-	"#232626", /* default background colour */
+	"#ebdbb2", /* default foreground colour */
+	"#1d2021", /* default background colour */
 };
 
 
